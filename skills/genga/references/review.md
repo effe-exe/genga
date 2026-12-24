@@ -1,0 +1,43 @@
+# Reviewing a draft
+
+Watch the draft for what it is: a cheap way to find faults. It will have some.
+
+## How to look
+
+If you can run ffmpeg, take two stills for every second and look at them in order:
+
+```
+ffmpeg -i draft.mp4 -vf "fps=2,scale=320:-2,tile=6x5" sheet_%02d.png
+```
+
+Then look closer at the hits, four times denser: `-ss 19 -t 2 -vf "fps=8,..."`. If you can't open
+video, ask the person for screenshots at the seconds you name. A still doesn't show
+rhythm or sound: the person has to judge those, so ask them two precise questions, for
+example "does the silence at 16 feel long enough?".
+
+## What to look for
+
+| Look at | Typical fault |
+|---|---|
+| Characters | Legs or arms appear, the object changes hand, a face turns generic |
+| Wounds and damage | They vanish after the cut |
+| Place | Landmark moves, lamps come back on |
+| Cuts | A shot missing, two merged, an action shown twice |
+| The key moment | Too small, too far, or over before you see it |
+| Hits | No wind-up, no reaction, bodies pass through each other |
+| Edges | The reference picture itself on screen, writing, a stray logo |
+| Originality | Someone famous crept in |
+
+## Report
+
+Seconds, fault, how much it hurts (1 a detail, 2 a viewer notices, 3 it breaks the scene).
+Then **one** recommendation:
+
+- **Keep.** Only 1s. The final may keep small faults: say which ones.
+- **Fix in the edit, for free.** Cut a bad half second, repeat a good frame, hide a jump
+  under a sound or an impact frame. Try this before paying.
+- **Redo.** At least one 3. Change only what caused it, one or two shots at a time. If you
+  rewrite everything you won't know what helped. New price card.
+
+After two redos with the same fault, stop redoing. The shot is asking for something the
+model doesn't do: make it simpler, or show it from another side.
