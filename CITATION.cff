@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use or adapt Genga, please credit it like this."
+title: "Genga"
+type: software
+authors:
+  - given-names: Federico
+    family-names: Vietti
+    alias: effe-exe
+repository-code: "https://github.com/effe-exe/genga"
+license: CC-BY-4.0
+abstract: "A skill for AI assistants that takes a person from an idea to a finished anime scene with original characters, using their own Higgsfield account, with the price shown before every paid step."
+keywords: [skill, anime, claude, chatgpt, higgsfield, kling, animation, storyboard]

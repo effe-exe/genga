@@ -1,0 +1,70 @@
+# The video prompt
+
+One prompt makes the whole scene, cuts included. The storyboard gives the content, this
+gives the form. Keep it under 5,000 characters and spend most of them on the shots.
+
+## Template
+
+```
+[N]-second original hand-drawn anime, [vertical 9:16], [NUMBER] shots.
+[ONE SENTENCE: who wants what, what stands in the way, how it ends.]
+
+PICTURES
+[IMAGE 1] is [NAME]: [3 marks that must never change].
+[IMAGE 2] is [NAME]: [3 marks].
+[IMAGE 3] is the only place: [place, landmark, time of day].
+They show the design. Don't put the pictures themselves on screen.
+Only these [NUMBER] characters exist. Damage stays once it is made.
+
+DRAWING
+[Line], flat colours, two tones of shadow. Fast movement becomes [ink smears / stretched
+shapes]. Wind-up before each blow; dust, cloth and hair keep moving after it.
+Colours: [2-3]. [BRIGHT COLOUR] only on [NAME].
+[Light: one source, until which shot.]
+
+SHOTS
+1 (0-1.5s) [framing, camera movement]: [one action, one detail].
+2 (1.5-3.2s) ...
+
+SOUND
+[One sound for each character.] [Ambience.] Complete silence from [X] to [Y].
+[No music. / No one speaks. / Who says what.]
+
+LEAVE OUT
+Writing, subtitles, logos, extra characters, extra limbs[, music].
+```
+
+How to name the pictures depends on where the prompt goes:
+- on the Higgsfield website: `@image1`, `@image2`, in upload order;
+- through the connector with `kling_4_5_preview`: `<<<image_1>>>`, `<<<image_2>>>`.
+
+Name every picture you attach, and never one you didn't.
+
+## Writing the shots
+
+- Times run from 0 to the end with no hole and no overlap. Decimals are fine.
+- Start with the framing, then the camera, then the action: *Close, moving in: she winds
+  the chain once more around her fist. Her hand shakes.*
+- Use verbs you can film. Not "a desperate struggle" but "she grabs the hand that holds the
+  key".
+- Give a speed to what must be fast: "in half a second".
+- One camera movement for each shot, with a place where it stops.
+- For the key moment add seconds inside the shot: `19-21s they collide in mid-air; two black
+  and white drawings; a ring of dust puts out the lamps`.
+- Say the mark again when a character comes back after a few shots: "limping", "ink on the
+  shoulder".
+- Small numbers. "Three quills shatter, the fourth goes in" is about the limit.
+
+## Blood and violence
+
+Higgsfield's own guide says red blood makes the job stop. We wrote ours as black ink in
+flat splashes from the start. Keep wounds out of close-ups, no severed parts, and never use
+other words to slip something past a refusal: change the scene.
+
+## Before you pay
+
+`node scripts/check.mjs prompt.txt --seconds 30 --images 4` checks length, times,
+pictures, brackets left empty and a few phrases that cause trouble. By eye, check:
+1. Can someone who never saw the storyboard tell the story back?
+2. Is every character in the shots also in PICTURES?
+3. Is there one thing in the scene you'd tell a friend about?
