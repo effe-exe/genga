@@ -90,6 +90,12 @@ COLOUR] as the only strong accent. Original designs. No writing, no logo.
 the approved picture and say what to take from it: "use the picture only for the species
 and the drawing style". Then describe what is different.
 
+**Faces, when someone acts without words.** From the approved picture, make one or two close-ups
+with the expressions the scene needs, and attach those too.
+
+**A crowd** doesn't need a sheet for each person: one wide picture of the place with people of
+different ages, faces and clothes is enough.
+
 **Place**
 ```
 Background painting for a hand-drawn anime, nobody in it. [PLACE] at [TIME OF DAY], seen from

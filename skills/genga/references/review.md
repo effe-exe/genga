@@ -30,6 +30,9 @@ example "does the silence at 16 feel long enough?".
 | Edges | The reference picture itself on screen, writing, a stray logo |
 | Originality | Someone famous crept in |
 
+Watch for things that tell the wrong story, too: a shadow or a hat in the wrong place can make
+people believe someone else is there.
+
 ## Report
 
 Seconds, fault, how much it hurts (1 a detail, 2 a viewer notices, 3 it breaks the scene).
@@ -39,6 +42,8 @@ Then **one** recommendation:
 - **Fix in the edit, for free.** Cut a bad half second, repeat a good frame, hide a jump
   under a sound or an impact frame. Cut the tail of every shot: ours went from 30.7 to 24.2
   seconds and got faster. Shake the picture on the hits. Try this before paying.
+- **Splice.** You already have two takes: use the good part of each, joined on a cut or a hit.
+  At 1080p you pay to finish every take you use, so put that on the price card.
 - **Redo.** At least one 3. Change only what caused it, one or two shots at a time. If you
   rewrite everything you won't know what helped. New price card.
 

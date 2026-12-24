@@ -90,7 +90,9 @@ written up with Claude.
 
 The pictures and video are made with the person's own tools: Higgsfield's connector, Anime Studio and
 [Kling](https://kling.ai). Their Anime Studio workflow showed us what an assistant can do in this field, and
-some facts about limits come from their guides. The text and the code here are ours. Genga is
+some facts about limits come from their guides. The advice on the camera side,
+several opponents, silent acting, crowds, spoken lines and joining takes comes from their
+[ITOKIRI tutorial](https://www.youtube.com/watch?v=_pCSCiFnKPg). The text and the code here are ours. Genga is
 independent, and not affiliated with Higgsfield, Kling, Anthropic or OpenAI.
 
 ## License

@@ -73,6 +73,7 @@ gabbia, con immagini, prompt, le 15 inquadrature e i costi (in inglese).
 ## Crediti e licenza
 
 Creata da Federico Vietti ([effe.exe](https://effedotexe.com)), scritta con Claude. Usa gli strumenti di
-Higgsfield e Kling, ma è indipendente e non affiliata a loro. Testi e codice sono nostri.
+Higgsfield e Kling, ma è indipendente e non affiliata a loro. Testi e codice sono nostri. Alcuni consigli su
+combattimenti, recitazione e montaggio vengono dal loro [tutorial di ITOKIRI](https://www.youtube.com/watch?v=_pCSCiFnKPg).
 
 [CC BY 4.0](LICENSE): puoi usarla, cambiarla e condividerla, anche per lavoro, citando la fonte.
