@@ -52,8 +52,8 @@ You can write in your own language.
 left. That is an instruction to the assistant, not a lock: if you want to be sure, keep your
 assistant's own confirmations switched on for Higgsfield.
 
-On 24 December 2026, 15 seconds with three pictures came to about 58 credits: 5 for the
-pictures, 15 for the draft and 38 for the final. Each extra draft adds 15.
+On 24 December 2026, 15 seconds with three pictures came to about 60 credits: 5 for the
+pictures, 15 for the draft and about 40 for the final. Each extra draft adds 15.
 
 ## An example
 

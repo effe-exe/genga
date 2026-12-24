@@ -19,7 +19,7 @@ stop. Wait for a clear yes to *that* card.
 
 > **Draft of the scene**: 1 video, 15 seconds, 480p
 > **Price now: 15 credits.** Spent so far: 7. You have 412.
-> If you like it, the 1080p final would be about 38 more. Shall I make the draft?
+> If you like it, the 1080p final would be about 40 more. Shall I make the draft?
 
 - Get the price from Higgsfield at that moment. Prices in these files are examples with a
   date, never a quote. If you can't get it, say so and tell the person where they see it.
@@ -443,7 +443,10 @@ Quotes from the connector, in credits:
 | Video, 480p draft | 1 for each second |
 | Video, 1080p | 2.5 for each second |
 
-So a first scene of 15 seconds with three pictures is about 5 + 15 + 38 = **58 credits** if the
+Finishing a draft can cost slightly more than a fresh 1080p quote of the same length: our 30-second
+draft was quoted at 77.5, not 75. Quote the final with `draft_job_id` before asking for the yes.
+
+So a first scene of 15 seconds with three pictures is about 5 + 15 + 40 = **60 credits** if the
 first draft is good, and 15 more for every other draft. Say it like that: people should know
 the cost of a second try before the first one.
 
