@@ -48,6 +48,17 @@ One place, seen empty. It needs:
 
 ## Picture prompts
 
+**Draw flat, or the video looks 3D.** The video model copies how the pictures are painted. Our
+first sheets had cracks in the stone, single hairs and soft shading, and the draft looked like
+3D. Flat sheets fixed it:
+- big simple shapes: about twelve flat plates instead of hundreds of scales;
+- fur and hair as one solid shape with a few points;
+- one hard shadow, no gradients, no texture, large areas of pure black;
+- an action pose on the same sheet.
+
+For a fight, add one or two **key frames** as extra pictures: a charge seen through a very wide
+lens, a blow in mid-air with stretched limbs. They show how movement is drawn, not who is there.
+
 Fill the brackets, one picture at a time.
 
 **Character**
@@ -56,8 +67,8 @@ Design sheet for an original animated character, plain pale grey background. The
 character three times: whole body from the front, whole body from the back, face close up.
 [WHO: age, trade, build]. Hair: [HAIR]. Clothes: [CLOTHES, WITH COLOURS]. Always carries
 [OBJECT] in the [RIGHT/LEFT] hand. Old mark: [MARK].
-Hand-drawn anime, [LINE: scratchy ink / thin and even / thick], flat colours with two tones of
-shadow, quiet palette of [2-3 COLOURS], [BRIGHT COLOUR] as the only strong accent.
+Hand-drawn anime, [LINE: scratchy ink / thin and even / thick], flat colours with one
+hard shadow, no texture, no gradients, quiet palette of [2-3 COLOURS], [BRIGHT COLOUR] as the only strong accent.
 Identical proportions and clothes in the three views. No writing, no logo.
 ```
 
@@ -70,7 +81,8 @@ CREATURE: [NAME], [SIZE compared with something known]. Body like a cross betwee
 ANIMAL] and [REAL ANIMAL], covered in [MATERIAL]. [HEAD, AND HOW IT SENSES]. [WEAPON].
 [OLD WOUND]. Real animal weight and anatomy.
 HANDLER: [NAME], [AGE, BUILD, HAIR, CLOTHES], [OBJECT] in the [RIGHT/LEFT] hand, standing [WHERE].
-Hand-drawn anime, [LINE], flat colours with two tones of shadow, quiet palette, [BRIGHT
+Hand-drawn anime, [LINE], flat colours with one hard shadow, no
+texture, no gradients, large solid blacks, quiet palette, [BRIGHT
 COLOUR] as the only strong accent. Original designs. No writing, no logo.
 ```
 
@@ -90,6 +102,7 @@ Open floor in the middle, where the action will be. No people, no animals, no wr
 
 - Same number of legs, arms, wings and fingers in every view?
 - Is the object on the right side?
+- Flat? Any gradient, painted texture or single hair will turn into 3D in the video.
 - Same line and same palette in all the pictures? If the place looks painted by someone
   else, redo the place, not the characters.
 - Any writing or logo that crept in?

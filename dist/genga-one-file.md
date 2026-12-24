@@ -180,6 +180,17 @@ One place, seen empty. It needs:
 
 ## Picture prompts
 
+**Draw flat, or the video looks 3D.** The video model copies how the pictures are painted. Our
+first sheets had cracks in the stone, single hairs and soft shading, and the draft looked like
+3D. Flat sheets fixed it:
+- big simple shapes: about twelve flat plates instead of hundreds of scales;
+- fur and hair as one solid shape with a few points;
+- one hard shadow, no gradients, no texture, large areas of pure black;
+- an action pose on the same sheet.
+
+For a fight, add one or two **key frames** as extra pictures: a charge seen through a very wide
+lens, a blow in mid-air with stretched limbs. They show how movement is drawn, not who is there.
+
 Fill the brackets, one picture at a time.
 
 **Character**
@@ -188,8 +199,8 @@ Design sheet for an original animated character, plain pale grey background. The
 character three times: whole body from the front, whole body from the back, face close up.
 [WHO: age, trade, build]. Hair: [HAIR]. Clothes: [CLOTHES, WITH COLOURS]. Always carries
 [OBJECT] in the [RIGHT/LEFT] hand. Old mark: [MARK].
-Hand-drawn anime, [LINE: scratchy ink / thin and even / thick], flat colours with two tones of
-shadow, quiet palette of [2-3 COLOURS], [BRIGHT COLOUR] as the only strong accent.
+Hand-drawn anime, [LINE: scratchy ink / thin and even / thick], flat colours with one
+hard shadow, no texture, no gradients, quiet palette of [2-3 COLOURS], [BRIGHT COLOUR] as the only strong accent.
 Identical proportions and clothes in the three views. No writing, no logo.
 ```
 
@@ -202,7 +213,8 @@ CREATURE: [NAME], [SIZE compared with something known]. Body like a cross betwee
 ANIMAL] and [REAL ANIMAL], covered in [MATERIAL]. [HEAD, AND HOW IT SENSES]. [WEAPON].
 [OLD WOUND]. Real animal weight and anatomy.
 HANDLER: [NAME], [AGE, BUILD, HAIR, CLOTHES], [OBJECT] in the [RIGHT/LEFT] hand, standing [WHERE].
-Hand-drawn anime, [LINE], flat colours with two tones of shadow, quiet palette, [BRIGHT
+Hand-drawn anime, [LINE], flat colours with one hard shadow, no
+texture, no gradients, large solid blacks, quiet palette, [BRIGHT
 COLOUR] as the only strong accent. Original designs. No writing, no logo.
 ```
 
@@ -222,6 +234,7 @@ Open floor in the middle, where the action will be. No people, no animals, no wr
 
 - Same number of legs, arms, wings and fingers in every view?
 - Is the object on the right side?
+- Flat? Any gradient, painted texture or single hair will turn into 3D in the video.
 - Same line and same palette in all the pictures? If the place looks painted by someone
   else, redo the place, not the characters.
 - Any writing or logo that crept in?
@@ -264,7 +277,7 @@ One row for each shot:
 | 1.5-3.2 | A man dangles the key and smiles, the mother far behind him | Low, past the key, fast pull back | One key |
 
 - **One action for each shot.** If you need "and then", it's two shots.
-- **Pace.** Action: a cut about every two seconds. Quiet scenes: every three or four. We
+- **Pace.** Action: a cut every one to two seconds. Quiet scenes: every three or four. We
   started with 10 shots in 30 seconds and went to 15 for the fight.
 - **The hit needs a before and an after.** Before: weight shifts, breath in. After: cloth,
   hair, dust and debris keep moving. Without them blows look like touches.
@@ -290,6 +303,16 @@ gives the form. Keep it under 5,000 characters and spend most of them on the sho
 ## Template
 
 ```
+LOOK
+Hand-drawn 2D cel animation from the first frame to the last. [Line: clean on still poses,
+rough on fast moves.] Flat fills, one hard shadow, large solid blacks. Not 3D, no gradients, no
+texture, no lens blur.
+
+MOTION
+SMEAR: [limbs stretch into long brush shapes]. HIT STOP: [contact freezes for three drawings,
+then everything flies]. IMPACT FRAME: [two rough drawings, black on white]. Wind-up before each
+blow; dust, cloth and hair keep moving after it.
+
 [N]-second original hand-drawn anime, [vertical 9:16], [NUMBER] shots.
 [ONE SENTENCE: who wants what, what stands in the way, how it ends.]
 
@@ -300,10 +323,8 @@ PICTURES
 They show the design. Don't put the pictures themselves on screen.
 Only these [NUMBER] characters exist. Damage stays once it is made.
 
-DRAWING
-[Line], flat colours, two tones of shadow. Fast movement becomes [ink smears / stretched
-shapes]. Wind-up before each blow; dust, cloth and hair keep moving after it.
-Colours: [2-3]. [BRIGHT COLOUR] only on [NAME].
+COLOURS
+[2-3]. [BRIGHT COLOUR] only on [NAME].
 [Light: one source, until which shot.]
 
 SHOTS
@@ -317,6 +338,11 @@ SOUND
 LEAVE OUT
 Writing, subtitles, logos, extra characters, extra limbs[, music].
 ```
+
+**The look comes first.** Our first prompt spent one line on it, and the draft looked like 3D. The
+second opened with LOOK, then explained each trick once in MOTION, so a shot only has to say
+"HIT STOP" or "SMEAR". Keep the MOTION words your scene uses and delete the rest. If you attach
+key frames, say it under PICTURES: "[IMAGE 5] shows only how fast shots are drawn".
 
 How to name the pictures depends on where the prompt goes:
 - on the Higgsfield website: `@image1`, `@image2`, in upload order;
@@ -332,6 +358,7 @@ Name every picture you attach, and never one you didn't.
 - Use verbs you can film. Not "a desperate struggle" but "she grabs the hand that holds the
   key".
 - Give a speed to what must be fast: "in half a second".
+- One event for each shot. In a fight, 1 to 2 seconds each; then one long hold, so it lands.
 - One camera movement for each shot, with a place where it stops.
 - For the key moment add seconds inside the shot: `19-21s they collide in mid-air; two black
   and white drawings; a ring of dust puts out the lamps`.
@@ -481,6 +508,8 @@ example "does the silence at 16 feel long enough?".
 | Cuts | A shot missing, two merged, an action shown twice |
 | The key moment | Too small, too far, or over before you see it |
 | Hits | No wind-up, no reaction, bodies pass through each other |
+| Look | It turns 3D: soft shading, texture, gliding movement. Redo the pictures flatter first, then the LOOK block |
+| Pace | Shots go on after the action is over |
 | Edges | The reference picture itself on screen, writing, a stray logo |
 | Originality | Someone famous crept in |
 
@@ -491,7 +520,8 @@ Then **one** recommendation:
 
 - **Keep.** Only 1s. The final may keep small faults: say which ones.
 - **Fix in the edit, for free.** Cut a bad half second, repeat a good frame, hide a jump
-  under a sound or an impact frame. Try this before paying.
+  under a sound or an impact frame. Cut the tail of every shot: ours went from 30.7 to 24.2
+  seconds and got faster. Shake the picture on the hits. Try this before paying.
 - **Redo.** At least one 3. Change only what caused it, one or two shots at a time. If you
   rewrite everything you won't know what helped. New price card.
 

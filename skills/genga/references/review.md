@@ -25,6 +25,8 @@ example "does the silence at 16 feel long enough?".
 | Cuts | A shot missing, two merged, an action shown twice |
 | The key moment | Too small, too far, or over before you see it |
 | Hits | No wind-up, no reaction, bodies pass through each other |
+| Look | It turns 3D: soft shading, texture, gliding movement. Redo the pictures flatter first, then the LOOK block |
+| Pace | Shots go on after the action is over |
 | Edges | The reference picture itself on screen, writing, a stray logo |
 | Originality | Someone famous crept in |
 
@@ -35,7 +37,8 @@ Then **one** recommendation:
 
 - **Keep.** Only 1s. The final may keep small faults: say which ones.
 - **Fix in the edit, for free.** Cut a bad half second, repeat a good frame, hide a jump
-  under a sound or an impact frame. Try this before paying.
+  under a sound or an impact frame. Cut the tail of every shot: ours went from 30.7 to 24.2
+  seconds and got faster. Shake the picture on the hits. Try this before paying.
 - **Redo.** At least one 3. Change only what caused it, one or two shots at a time. If you
   rewrite everything you won't know what helped. New price card.
 

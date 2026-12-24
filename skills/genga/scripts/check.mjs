@@ -33,7 +33,7 @@ else {
   if (!near(shots[0].from, 0)) errors.push(`The first shot starts at ${shots[0].from}, not 0.`);
   shots.forEach((s, i) => {
     if (s.to <= s.from) errors.push(`Shot ${i + 1} ends (${s.to}) before it starts (${s.from}).`);
-    else if (s.to - s.from < 1.2) notes.push(`Shot ${i + 1} lasts ${(s.to - s.from).toFixed(1)}s: probably too short to read.`);
+    else if (s.to - s.from < 0.95) notes.push(`Shot ${i + 1} lasts ${(s.to - s.from).toFixed(1)}s: probably too short to read.`);
     const next = shots[i + 1];
     if (next && !near(s.to, next.from)) errors.push(`${next.from > s.to ? "Hole" : "Overlap"} between shot ${i + 1} (ends ${s.to}) and shot ${i + 2} (starts ${next.from}).`);
   });
