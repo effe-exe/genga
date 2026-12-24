@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Genga. From an idea to your own anime scene." width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Genga. From an idea to your own anime scene." width="100%"></p>
 
 # Genga
 
