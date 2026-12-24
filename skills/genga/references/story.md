@@ -28,7 +28,7 @@ One row for each shot:
 | 1.5-3.2 | A man dangles the key and smiles, the mother far behind him | Low, past the key, fast pull back | One key |
 
 - **One action for each shot.** If you need "and then", it's two shots.
-- **Pace.** Action: a cut about every two seconds. Quiet scenes: every three or four. We
+- **Pace.** Action: a cut every one to two seconds. Quiet scenes: every three or four. We
   started with 10 shots in 30 seconds and went to 15 for the fight.
 - **The hit needs a before and an after.** Before: weight shifts, breath in. After: cloth,
   hair, dust and debris keep moving. Without them blows look like touches.

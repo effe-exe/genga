@@ -6,6 +6,16 @@ gives the form. Keep it under 5,000 characters and spend most of them on the sho
 ## Template
 
 ```
+LOOK
+Hand-drawn 2D cel animation from the first frame to the last. [Line: clean on still poses,
+rough on fast moves.] Flat fills, one hard shadow, large solid blacks. Not 3D, no gradients, no
+texture, no lens blur.
+
+MOTION
+SMEAR: [limbs stretch into long brush shapes]. HIT STOP: [contact freezes for three drawings,
+then everything flies]. IMPACT FRAME: [two rough drawings, black on white]. Wind-up before each
+blow; dust, cloth and hair keep moving after it.
+
 [N]-second original hand-drawn anime, [vertical 9:16], [NUMBER] shots.
 [ONE SENTENCE: who wants what, what stands in the way, how it ends.]
 
@@ -16,10 +26,8 @@ PICTURES
 They show the design. Don't put the pictures themselves on screen.
 Only these [NUMBER] characters exist. Damage stays once it is made.
 
-DRAWING
-[Line], flat colours, two tones of shadow. Fast movement becomes [ink smears / stretched
-shapes]. Wind-up before each blow; dust, cloth and hair keep moving after it.
-Colours: [2-3]. [BRIGHT COLOUR] only on [NAME].
+COLOURS
+[2-3]. [BRIGHT COLOUR] only on [NAME].
 [Light: one source, until which shot.]
 
 SHOTS
@@ -33,6 +41,11 @@ SOUND
 LEAVE OUT
 Writing, subtitles, logos, extra characters, extra limbs[, music].
 ```
+
+**The look comes first.** Our first prompt spent one line on it, and the draft looked like 3D. The
+second opened with LOOK, then explained each trick once in MOTION, so a shot only has to say
+"HIT STOP" or "SMEAR". Keep the MOTION words your scene uses and delete the rest. If you attach
+key frames, say it under PICTURES: "[IMAGE 5] shows only how fast shots are drawn".
 
 How to name the pictures depends on where the prompt goes:
 - on the Higgsfield website: `@image1`, `@image2`, in upload order;
@@ -48,6 +61,7 @@ Name every picture you attach, and never one you didn't.
 - Use verbs you can film. Not "a desperate struggle" but "she grabs the hand that holds the
   key".
 - Give a speed to what must be fast: "in half a second".
+- One event for each shot. In a fight, 1 to 2 seconds each; then one long hold, so it lands.
 - One camera movement for each shot, with a place where it stops.
 - For the key moment add seconds inside the shot: `19-21s they collide in mid-air; two black
   and white drawings; a ring of dust puts out the lamps`.
