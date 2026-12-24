@@ -377,7 +377,8 @@ Name every picture you attach, and never one you didn't.
 - Start with the framing, then the camera, then the action: *Close, moving in: she winds
   the chain once more around her fist. Her hand shakes.*
 - If someone speaks, put how before what: *out of breath, laughing inside the words: "You're
-  back!"* Plain words work, no acting terms needed.
+  back!"* Plain words work, no acting terms needed. We tried it in
+  Italian: the words were clear and the lips moved with them.
 - Use verbs you can film. Not "a desperate struggle" but "she grabs the hand that holds the
   key".
 - Give a speed to what must be fast: "in half a second".
@@ -501,8 +502,8 @@ Quotes from the connector, in credits:
 | Video, 480p draft | 1 for each second |
 | Video, 1080p | 2.5 for each second |
 
-Finishing a draft can cost slightly more than a fresh 1080p quote of the same length: our 30-second
-draft was quoted at 77.5, not 75. Quote the final with `draft_job_id` before asking for the yes.
+Finishing a draft costs slightly more than a fresh 1080p quote of the same length: our drafts were
+quoted at 77.5 for 30 seconds, 27.5 for 10 and 22.5 for 8, always about one second more. Quote the final with `draft_job_id` before asking for the yes.
 
 So a first scene of 15 seconds with three pictures is about 5 + 15 + 40 = **60 credits** if the
 first draft is good, and 15 more for every other draft. Say it like that: people should know
@@ -558,6 +559,12 @@ Then **one** recommendation:
   seconds and got faster. Shake the picture on the hits. Try this before paying.
 - **Splice.** You already have two takes: use the good part of each, joined on a cut or a hit.
   At 1080p you pay to finish every take you use, so put that on the price card.
+- **Make only what's missing.** The take is good but a moment is weak or absent: draft that
+  moment alone, 8 to 10 seconds, and cut it into the good take. We added a special attack and
+  spoken lines this way, for 10 credits a take instead of 30. A new clip tends to drift from
+  the look of the film: our first try came out softer and more painted. What fixed it: a sheet
+  with four real frames of the good take as the first picture, and in the prompt "these shots
+  are cut into the finished film: match those frames".
 - **Redo.** At least one 3. Change only what caused it, one or two shots at a time. If you
   rewrite everything you won't know what helped. New price card.
 

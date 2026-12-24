@@ -92,8 +92,8 @@ Quotes from the connector, in credits:
 | Video, 480p draft | 1 for each second |
 | Video, 1080p | 2.5 for each second |
 
-Finishing a draft can cost slightly more than a fresh 1080p quote of the same length: our 30-second
-draft was quoted at 77.5, not 75. Quote the final with `draft_job_id` before asking for the yes.
+Finishing a draft costs slightly more than a fresh 1080p quote of the same length: our drafts were
+quoted at 77.5 for 30 seconds, 27.5 for 10 and 22.5 for 8, always about one second more. Quote the final with `draft_job_id` before asking for the yes.
 
 So a first scene of 15 seconds with three pictures is about 5 + 15 + 40 = **60 credits** if the
 first draft is good, and 15 more for every other draft. Say it like that: people should know

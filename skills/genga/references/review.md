@@ -44,6 +44,12 @@ Then **one** recommendation:
   seconds and got faster. Shake the picture on the hits. Try this before paying.
 - **Splice.** You already have two takes: use the good part of each, joined on a cut or a hit.
   At 1080p you pay to finish every take you use, so put that on the price card.
+- **Make only what's missing.** The take is good but a moment is weak or absent: draft that
+  moment alone, 8 to 10 seconds, and cut it into the good take. We added a special attack and
+  spoken lines this way, for 10 credits a take instead of 30. A new clip tends to drift from
+  the look of the film: our first try came out softer and more painted. What fixed it: a sheet
+  with four real frames of the good take as the first picture, and in the prompt "these shots
+  are cut into the finished film: match those frames".
 - **Redo.** At least one 3. Change only what caused it, one or two shots at a time. If you
   rewrite everything you won't know what helped. New price card.
 
