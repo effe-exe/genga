@@ -58,7 +58,7 @@ The pictures were made with another service, so they aren't in this count.
 
 ## What came out of the draft
 
-The first draft was good enough to keep: 30 credits, ready in 5 to 11 minutes. All 15 shots were
+The first draft came through without being refused: 30 credits, ready in 5 to 11 minutes. All 15 shots were
 there, in order. The four pictures kept both beasts, both handlers, the cub, the cage and the
 quarry steady, and the shoulder wound stayed to the end.
 
