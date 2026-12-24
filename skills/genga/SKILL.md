@@ -132,3 +132,6 @@ That is several scenes. Write the whole story first, then one storyboard and one
 scene, always with the same pictures and the same words for each character. End each scene
 on a movement that the next one picks up. Make and approve the first draft before paying
 for the second.
+
+Say what it may cost before they fall in love with it. Higgsfield counted 4,282 credits for its
+own four-minute film, with about seven takes in ten usable.

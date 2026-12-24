@@ -48,7 +48,15 @@ it again may pay twice.
 | Vertical scene with several pictures | Kling 4.5 `kling_4_5_preview`, pictures as `image_references` | 3 to 45 seconds, up to 10 pictures. This is what we used |
 | Horizontal scene, less to decide | Anime Studio `animation_studio_video` | Drawn by Kling 4.5 too. With several pictures its clip is 16:9; for vertical it needs a vertical first frame |
 
-The connector's Kling 4.5 can't mix a first frame with reference pictures: choose one.
+The connector's Kling 4.5 can't mix a first or last frame with reference pictures: choose one.
+
+Two tricks from Higgsfield's own [ITOKIRI tutorial](https://www.youtube.com/watch?v=_pCSCiFnKPg), which we haven't tried yet:
+
+- **More than ten pictures.** Put them all on one sheet, number each one, and use the numbers in the
+  prompt. In the film the sheet is the first frame (`start_image`), so the clip may open on
+  it: cut those frames.
+- **A new angle that must match the next shot.** Make a short clip with a first frame and, as last
+  frame (`end_image`), the opening still of the shot that follows.
 
 Higgsfield also has its own guided workflow: `/anime-studio` inside the connector. It is
 good for episodes and saved casts. If the person prefers it, load it and follow it: rule 1

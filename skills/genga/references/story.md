@@ -34,10 +34,19 @@ One row for each shot:
   hair, dust and debris keep moving. Without them blows look like touches.
 - **Change the camera with the feeling.** Near the floor makes things huge, from above
   makes them helpless, close makes us stay. Never the same framing twice in a row.
-- **Keep one side each.** If she runs left to right, she does until something turns her.
+- **Keep one side each.** If she runs left to right, she does until something turns her. Pick the
+  side the camera stays on and write it down: "the cage is always on the left". Fast cuts
+  confuse people as soon as that flips.
+- **Several opponents, one at a time.** "She beats all three" gives you someone running past
+  them. Write who comes first, with what, how she avoids it and how it ends, then the next.
+- **Don't announce the surprise.** Everyone should expect something else until the frame it
+  happens. A long wind-up before the first blow is the usual reason an opening feels slow.
 - **One spectacular shot**, not five. Decide which one and give it the most seconds.
 - **Damage stays.** A wound at second 11 is there at second 30. Write it in later shots.
 - **The first second** has to work without sound and without context.
 
 Read the table aloud with a stopwatch. If you can't say an action in its seconds, the model
 can't draw it either.
+
+*The camera side, the opponents one by one and the slow opening are lessons Higgsfield shares in its
+[ITOKIRI tutorial](https://www.youtube.com/watch?v=_pCSCiFnKPg), told here in our words.*

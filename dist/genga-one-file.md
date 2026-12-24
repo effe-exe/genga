@@ -126,6 +126,9 @@ scene, always with the same pictures and the same words for each character. End 
 on a movement that the next one picks up. Make and approve the first draft before paying
 for the second.
 
+Say what it may cost before they fall in love with it. Higgsfield counted 4,282 credits for its
+own four-minute film, with about seven takes in ten usable.
+
 ---
 
 <!-- part: characters -->
@@ -222,6 +225,12 @@ COLOUR] as the only strong accent. Original designs. No writing, no logo.
 the approved picture and say what to take from it: "use the picture only for the species
 and the drawing style". Then describe what is different.
 
+**Faces, when someone acts without words.** From the approved picture, make one or two close-ups
+with the expressions the scene needs, and attach those too.
+
+**A crowd** doesn't need a sheet for each person: one wide picture of the place with people of
+different ages, faces and clothes is enough.
+
 **Place**
 ```
 Background painting for a hand-drawn anime, nobody in it. [PLACE] at [TIME OF DAY], seen from
@@ -283,13 +292,22 @@ One row for each shot:
   hair, dust and debris keep moving. Without them blows look like touches.
 - **Change the camera with the feeling.** Near the floor makes things huge, from above
   makes them helpless, close makes us stay. Never the same framing twice in a row.
-- **Keep one side each.** If she runs left to right, she does until something turns her.
+- **Keep one side each.** If she runs left to right, she does until something turns her. Pick the
+  side the camera stays on and write it down: "the cage is always on the left". Fast cuts
+  confuse people as soon as that flips.
+- **Several opponents, one at a time.** "She beats all three" gives you someone running past
+  them. Write who comes first, with what, how she avoids it and how it ends, then the next.
+- **Don't announce the surprise.** Everyone should expect something else until the frame it
+  happens. A long wind-up before the first blow is the usual reason an opening feels slow.
 - **One spectacular shot**, not five. Decide which one and give it the most seconds.
 - **Damage stays.** A wound at second 11 is there at second 30. Write it in later shots.
 - **The first second** has to work without sound and without context.
 
 Read the table aloud with a stopwatch. If you can't say an action in its seconds, the model
 can't draw it either.
+
+*The camera side, the opponents one by one and the slow opening are lessons Higgsfield shares in its
+[ITOKIRI tutorial](https://www.youtube.com/watch?v=_pCSCiFnKPg), told here in our words.*
 
 ---
 
@@ -327,6 +345,9 @@ COLOURS
 [2-3]. [BRIGHT COLOUR] only on [NAME].
 [Light: one source, until which shot.]
 
+CAMERA SIDE
+The camera stays on the same side in every shot: [LANDMARK] is always on the [LEFT/RIGHT].
+
 SHOTS
 1 (0-1.5s) [framing, camera movement]: [one action, one detail].
 2 (1.5-3.2s) ...
@@ -355,6 +376,8 @@ Name every picture you attach, and never one you didn't.
 - Times run from 0 to the end with no hole and no overlap. Decimals are fine.
 - Start with the framing, then the camera, then the action: *Close, moving in: she winds
   the chain once more around her fist. Her hand shakes.*
+- If someone speaks, put how before what: *out of breath, laughing inside the words: "You're
+  back!"* Plain words work, no acting terms needed.
 - Use verbs you can film. Not "a desperate struggle" but "she grabs the hand that holds the
   key".
 - Give a speed to what must be fast: "in half a second".
@@ -434,7 +457,15 @@ it again may pay twice.
 | Vertical scene with several pictures | Kling 4.5 `kling_4_5_preview`, pictures as `image_references` | 3 to 45 seconds, up to 10 pictures. This is what we used |
 | Horizontal scene, less to decide | Anime Studio `animation_studio_video` | Drawn by Kling 4.5 too. With several pictures its clip is 16:9; for vertical it needs a vertical first frame |
 
-The connector's Kling 4.5 can't mix a first frame with reference pictures: choose one.
+The connector's Kling 4.5 can't mix a first or last frame with reference pictures: choose one.
+
+Two tricks from Higgsfield's own [ITOKIRI tutorial](https://www.youtube.com/watch?v=_pCSCiFnKPg), which we haven't tried yet:
+
+- **More than ten pictures.** Put them all on one sheet, number each one, and use the numbers in the
+  prompt. In the film the sheet is the first frame (`start_image`), so the clip may open on
+  it: cut those frames.
+- **A new angle that must match the next shot.** Make a short clip with a first frame and, as last
+  frame (`end_image`), the opening still of the shot that follows.
 
 Higgsfield also has its own guided workflow: `/anime-studio` inside the connector. It is
 good for episodes and saved casts. If the person prefers it, load it and follow it: rule 1
@@ -513,6 +544,9 @@ example "does the silence at 16 feel long enough?".
 | Edges | The reference picture itself on screen, writing, a stray logo |
 | Originality | Someone famous crept in |
 
+Watch for things that tell the wrong story, too: a shadow or a hat in the wrong place can make
+people believe someone else is there.
+
 ## Report
 
 Seconds, fault, how much it hurts (1 a detail, 2 a viewer notices, 3 it breaks the scene).
@@ -522,6 +556,8 @@ Then **one** recommendation:
 - **Fix in the edit, for free.** Cut a bad half second, repeat a good frame, hide a jump
   under a sound or an impact frame. Cut the tail of every shot: ours went from 30.7 to 24.2
   seconds and got faster. Shake the picture on the hits. Try this before paying.
+- **Splice.** You already have two takes: use the good part of each, joined on a cut or a hit.
+  At 1080p you pay to finish every take you use, so put that on the price card.
 - **Redo.** At least one 3. Change only what caused it, one or two shots at a time. If you
   rewrite everything you won't know what helped. New price card.
 
