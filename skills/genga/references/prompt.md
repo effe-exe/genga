@@ -62,7 +62,8 @@ Name every picture you attach, and never one you didn't.
 - Start with the framing, then the camera, then the action: *Close, moving in: she winds
   the chain once more around her fist. Her hand shakes.*
 - If someone speaks, put how before what: *out of breath, laughing inside the words: "You're
-  back!"* Plain words work, no acting terms needed.
+  back!"* Plain words work, no acting terms needed. We tried it in
+  Italian: the words were clear and the lips moved with them.
 - Use verbs you can film. Not "a desperate struggle" but "she grabs the hand that holds the
   key".
 - Give a speed to what must be fast: "in half a second".
