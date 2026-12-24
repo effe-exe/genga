@@ -26,7 +26,7 @@ stop. Wait for a clear yes to *that* card.
 
 > **Draft of the scene**: 1 video, 15 seconds, 480p
 > **Price now: 15 credits.** Spent so far: 7. You have 412.
-> If you like it, the 1080p final would be about 38 more. Shall I make the draft?
+> If you like it, the 1080p final would be about 40 more. Shall I make the draft?
 
 - Get the price from Higgsfield at that moment. Prices in these files are examples with a
   date, never a quote. If you can't get it, say so and tell the person where they see it.

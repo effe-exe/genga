@@ -52,6 +52,25 @@ Kling 4.5 (`kling_4_5_preview`), the four pictures as references, 9:16, 30 secon
 | | Credits |
 |---|---|
 | Draft, 480p | 30 |
-| Final, 1080p (quoted, not made yet) | 75 |
+| Final, 1080p (quoted on the draft, not made yet) | 77.5 |
 
 The pictures were made with another service, so they aren't in this count.
+
+## What came out of the draft
+
+The first draft was good enough to keep: 30 credits, ready in 5 to 11 minutes. All 15 shots were
+there, in order. The four pictures kept both beasts, both handlers, the cub, the cage and the
+quarry steady, and the shoulder wound stayed to the end.
+
+What went wrong:
+
+| Second | Fault |
+|---|---|
+| 14.2 | After the punch Ottone drops out of the frame; only his glove with the key comes back |
+| 24 | Vespro bursts into ink and feathers, and we never see its body |
+| 24-30 | The picture is very dark |
+| 27.3-30 | The figures are small, and the cub is in Nives's arms instead of against its mother |
+| 30 | The violet eye opens only in the last third of a second |
+
+The dark ending and the late eye can be fixed in the edit, without new credits. The sound was
+measured but not listened to: the silence before the hardest blow is quiet, not silent.

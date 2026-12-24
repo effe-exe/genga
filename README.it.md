@@ -53,8 +53,8 @@ Il testo della skill è in inglese, ma tu puoi scrivere in italiano: ti risponde
 resta. È un’istruzione data all’assistente, non un lucchetto: per stare sicuro, lascia attive le
 conferme del tuo assistente per Higgsfield.
 
-Il 24 dicembre 2026, 15 secondi con tre immagini costavano circa 58 crediti: 5 per le
-immagini, 15 per la bozza e 38 per il finale. Ogni bozza in più ne aggiunge 15.
+Il 24 dicembre 2026, 15 secondi con tre immagini costavano circa 60 crediti: 5 per le
+immagini, 15 per la bozza e circa 40 per il finale. Ogni bozza in più ne aggiunge 15.
 
 ## Un esempio
 
