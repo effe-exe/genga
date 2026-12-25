@@ -58,9 +58,9 @@ pictures, 15 for the draft and about 40 for the final. Each extra draft adds 15.
 ## An example
 
 [La cava](examples/la-cava) is the scene we built it on: two beasts, two handlers and a caged
-cub, with the pictures, the prompts, the 15 shots and the cost.
+cub, with the pictures, the prompts, the draft we threw away and the real cost.
 
-<a href="examples/la-cava"><img src="examples/la-cava/4-cub-cage.jpg" alt="Drawing of a six-legged cub with marble plates, alone and in a rusted cage" width="70%"></a>
+<a href="examples/la-cava"><img src="examples/la-cava/final-1-gramigna.jpg" alt="A six-legged beast with bone-white plates breaks the floor" width="32%"> <img src="examples/la-cava/after-punch.jpg" alt="A woman punches a bald man with a chained fist, a key flies up" width="32%"> <img src="examples/la-cava/final-3-bite.jpg" alt="The beast bites the neck of a black bird with one violet eye" width="32%"></a>
 
 ## Check a prompt before paying
 

@@ -1,0 +1,23 @@
+LOOK. Hand-drawn 2D cel animation, first frame to last: every frame is an ink drawing. Gritty dark-fantasy fight sakuga. Thin clean line on held poses; loose, rough, sketchy line on every fast move. Flat fills, one hard shadow shape, huge solid black areas. Painted flat backgrounds, colours always as in <<<image_3>>>: slate-blue walls, dark maroon sky with a red horizon, pale floor. Bodies on twos with strong key poses. Red light is flat red shapes. Not 3D, no CG shading, no stone texture, no gradients, no lens blur, no text.
+
+MOTION. Fast moves are SMEARS: limbs stretch like rubber into long torn brush shapes, backgrounds tear into ink streaks. FISHEYE: ultra-wide lens almost touching the subject, near parts huge, walls bending; full frame, no round border. HIT STOP: contact freezes for three drawings, then everything flies. IMPACT FRAMES: two rough drawings, one black on white, one white on red. Splashes and angular shards cross the lens in every hit. No shot rests: the camera is always moving.
+
+SOUND. No music. Only beasts and effects: a rising stone growl, plates snapping open like blades, a breath of total silence at 2.6-3.0s, a roar, one deep crunching bite, a dry choked beak cry, wind, a huge ground hit.
+
+REFERENCES. Design only, never the grey sheets: <<<image_1>>> GRAMIGNA (ignore the woman). <<<image_2>>> VESPRO (ignore the man). <<<image_3>>> the only place, a quarry pit at red dusk. <<<image_4>>> Gramigna's special attack: plates open like a fan of blades, red light, red cracks, marble spikes. <<<image_5>>> the neck bite. <<<image_6>>> how fast shots are drawn.
+
+CHARACTERS. GRAMIGNA: huge six-legged black beast, bone-white plates, no eyes, red slits, iron collar, a violet quill stuck in its shoulder with black ink round it. VESPRO: black heron-like beast, long thin neck, four torn wings, beak splitting in three, one violet eye. The beasts bleed black ink. No people. Gramigna attacks left to right, Vespro right to left.
+
+10-second fight. 8 shots, hard cuts only, one event per shot.
+
+SHOTS.
+1 (0-1.4s) LOW FISHEYE from the floor, camera shaking, PUSH-IN: Gramigna drives its front claws into the marble. Its plates snap open one after another like a fan of blades, red light bursts between them.
+2 (1.4-2.6s) HIGH ANGLE, fast PULL-BACK: red cracks race across the whole white floor in a spiral, tall marble spikes erupt in a wave and close in on Vespro, who beats upward, one wing torn by a spike.
+3 (2.6-3.8s) EXTREME CLOSE-UP on Gramigna's closed jaws, one held drawing, then the mouth rips open straight at the lens: FISHEYE bulging, teeth curving round the edges of the frame, until the black throat swallows the camera.
+4 (3.8-4.7s) SIDE TRACKING, super fast: Gramigna shoots up through the air as one long black and red smear, straight at Vespro's throat.
+5 (4.7-6.2s) CLOSE, WIDE LENS: the jaws snap shut on Vespro's NECK. HIT STOP, IMPACT FRAMES. The neck bends over the teeth, the beak gapes, the violet eye goes wide, black ink bursts from the neck in long splashes across the lens.
+6 (6.2-7.6s) Camera ORBITS them fast in mid-air: Gramigna, still biting the neck, spins its whole body once and swings Vespro round like a whip, wings trailing, a ring of black ink drawn in the red sky.
+7 (7.6-8.6s) STEEP LOW ANGLE from the ground: Gramigna lets go; Vespro, whole body clearly visible, hurtles down at the lens, ink streaming from its neck.
+8 (8.6-10s) GROUND LEVEL: Vespro hits the floor back first. HIT STOP. The floor caves in, slabs leap up, ink splashes the lens. Behind, Gramigna lands on all six legs, plates still open, roaring.
+
+TALK. Nobody speaks.

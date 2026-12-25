@@ -1,12 +1,12 @@
 # La cava (the quarry)
 
-The scene Genga was built on: 30 seconds, vertical, four characters and a cub, all ours.
-effe directed it, Claude prepared it, Kling 4.5 draws it on Higgsfield.
+The scene Genga was built on: a vertical fight, four characters and a cub, all ours.
+effe directed it, Claude prepared it, Kling 4.5 drew it on Higgsfield.
 
 **One line.** In a marble quarry two handlers fight through their beasts over a caged cub, and
 the wounded mother wins it back.
 
-## The four pictures
+## The first four pictures
 
 | | |
 |---|---|
@@ -34,43 +34,60 @@ Compare it with the picture: the bandage on the jaw and the iron stitches barely
 shapes, the red and the chain came through at once. That's why the skill asks for three
 marks for each character and not ten.
 
-## How the story changed
+## How it changed
 
 1. **20 seconds, 8 shots.** Two beasts fight in a pit. It moved a lot and meant little.
 2. **30 seconds, 10 shots.** effe asked for the handlers to be in the story and to fight *over
    something*. In came the cub, the cage and the only key.
-3. **30 seconds, 15 shots.** Same story, a cut every two seconds, and black ink instead of
-   blood.
+3. **30 seconds, 15 shots.** Same story, faster cuts, black ink instead of blood. This was the
+   first one we paid for. It told the story, but effe saw it and said it looked too 3D. Dropped.
+   Its shots are in [shots.txt](shots.txt).
+4. **30 seconds, 20 shots.** Pictures redrawn flat, the look at the top of the prompt. Kept.
+5. **Three missing things.** A special attack, a bite on the neck and lines for the handlers, made as
+   separate 10-second clips and cut in.
 
-The 15 shots are in [shots.txt](shots.txt), as they were sent.
+| First draft | Final |
+|---|---|
+| ![The punch, with painted skin, blurred walls and soft shadows](before-punch.jpg) | ![The same punch with flat colours, hard shadows and a cracked pair of glasses](after-punch.jpg) |
+| ![Hands opening the padlock, dark and detailed like a 3D render](before-cage.jpg) | ![Nives opens the padlock of a flat, clean red cage](after-cage.jpg) |
+
+What made the difference: the four pictures above were painted, with stone cracks, single hairs
+and soft shading, and the video copied that. The new ones had about twelve flat plates, fur as one
+black shape and one hard shadow. Two extra pictures showed only how movement is drawn.
+
+| | | |
+|---|---|---|
+| ![Gramigna lands and breaks the floor](final-1-gramigna.jpg) | ![Gramigna's plates open like blades over red light](final-2-attack.jpg) | ![Gramigna's jaws close on Vespro's neck](final-3-bite.jpg) |
+
+## The prompts, as they were sent
+
+- [prompt-fight.txt](prompt-fight.txt): the 20 shots, 30 seconds, six pictures.
+- [prompt-attack.txt](prompt-attack.txt): the special attack and the bite, 10 seconds.
+- [prompt-voices.txt](prompt-voices.txt): the handlers' lines in Italian, 10 seconds. The first try looked
+  softer than the fight. This one starts from a sheet with four frames of the good take.
 
 ## Settings and cost
 
-Kling 4.5 (`kling_4_5_preview`), the four pictures as references, 9:16, 30 seconds, 480p draft,
-`director` mode, on 24 December 2026.
+Kling 4.5 (`kling_4_5_preview`), pictures as references, 9:16, 480p drafts, `director` mode, on
+24 December 2026.
 
 | | Credits |
 |---|---|
-| Draft, 480p | 30 |
-| Final, 1080p (quoted on the draft, not made yet) | 77.5 |
+| First draft, dropped | 30 |
+| New flat pictures and two key frames | 10.5 |
+| Studying how a fight is animated (video analysis) | 2.5 |
+| Second draft, kept | 30 |
+| Special attack, with its two key frames | 13.5 |
+| Handlers' lines, two tries | 20 |
+| The three takes finished at 1080p | 132.5 |
+| **Total** | **239** |
 
-The pictures were made with another service, so they aren't in this count.
+The first four pictures were made with another service, so they aren't in this count. Neither are the
+final voices, which were recorded again elsewhere, and the music.
 
-## What came out of the draft
+## What still isn't perfect
 
-The first draft came through without being refused: 30 credits, ready in 5 to 11 minutes. All 15 shots were
-there, in order. The four pictures kept both beasts, both handlers, the cub, the cage and the
-quarry steady, and the shoulder wound stayed to the end.
-
-What went wrong:
-
-| Second | Fault |
-|---|---|
-| 14.2 | After the punch Ottone drops out of the frame; only his glove with the key comes back |
-| 24 | Vespro bursts into ink and feathers, and we never see its body |
-| 24-30 | The picture is very dark |
-| 27.3-30 | The figures are small, and the cub is in Nives's arms instead of against its mother |
-| 30 | The violet eye opens only in the last third of a second |
-
-The dark ending and the late eye can be fixed in the edit, without new credits. The sound was
-measured but not listened to: the silence before the hardest blow is quiet, not silent.
+- Shots held too long after the action was over. Cutting their tails took the fight from 30.7 to
+  24.2 seconds, for free.
+- When Vespro is thrown down it turns into a black streak for a moment.
+- The spin and the fall of the special attack were small in the frame. We enlarged them in the edit.
