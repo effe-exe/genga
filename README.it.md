@@ -59,9 +59,9 @@ immagini, 15 per la bozza e circa 40 per il finale. Ogni bozza in più ne aggiun
 ## Un esempio
 
 [La cava](examples/la-cava) è la scena da cui è nata: due bestie, due padroni e un cucciolo in
-gabbia, con immagini, prompt, le 15 inquadrature e i costi (in inglese).
+gabbia, con immagini, prompt, la bozza che abbiamo buttato e i costi veri (in inglese).
 
-<a href="examples/la-cava"><img src="examples/la-cava/4-cub-cage.jpg" alt="Disegno di un cucciolo a sei zampe con placche di marmo, da solo e in una gabbia arrugginita" width="70%"></a>
+<a href="examples/la-cava"><img src="examples/la-cava/final-1-gramigna.jpg" alt="Una bestia a sei zampe con placche bianche spacca il pavimento" width="32%"> <img src="examples/la-cava/after-punch.jpg" alt="Una donna colpisce con il pugno incatenato un uomo calvo, una chiave vola in alto" width="32%"> <img src="examples/la-cava/final-3-bite.jpg" alt="La bestia morde il collo di un uccello nero con un occhio viola" width="32%"></a>
 
 ## Cosa non fa
 
